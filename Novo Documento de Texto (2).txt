@@ -1,0 +1,70 @@
+<details> <summary><strong>Mostrar código do index.html</strong></summary>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aula de Reforço Escolar NFG</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+</head>
+<body>
+    <header>
+        <h1>Aula de Reforço Escolar NFG</h1>
+        <p class="slogan">Nutrindo o conhecimento</p>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#aulas">Aulas</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Reforço escolar e acompanhamento personalizado</h2>
+        <p>Matemática, Português, Ciências e muito mais!</p>
+        <a href="#contato" class="btn">Agende uma aula</a>
+    </section>
+
+    <section id="sobre">
+        <h2>Sobre</h2>
+        <p>
+            O projeto "Aula de Reforço Escolar NFG" foi criado com o propósito de ajudar estudantes a superar dificuldades, construir confiança e desenvolver hábitos de estudo saudáveis. Aqui, cada aluno é atendido com atenção individualizada.
+        </p>
+    </section>
+
+    <section id="aulas">
+        <h2>Tipos de Aula</h2>
+        <ul>
+            <li>📚 Reforço escolar em todas as matérias</li>
+            <li>💡 Preparação para provas e vestibulares</li>
+            <li>🧠 Técnicas de estudo e organização</li>
+            <li>💻 Aulas online ou presenciais</li>
+        </ul>
+        <p><strong>Valores a partir de R$ 50/hora</strong></p>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>Entre em contato para agendar sua aula!</p>
+        <ul>
+            <li>📞 WhatsApp: <a href="https://wa.me/244946607879" target="_blank" class="whatsapp">+244 946 607 879</a></li>
+            <li>📧 Email: nfg.reforco@email.com</li>
+            <li>📍 Local: São Paulo - SP</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Aula de Reforço Escolar NFG</p>
+        <div class="social-icons">
+            <a href="https://wa.me/244946607879" target="_blank" class="whatsapp" title="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+        </div>
+    </footer>
+</body>
+</html>
